@@ -8,10 +8,10 @@
   },
   "license": "Apache-2.0",
   "dependencies": {
-    "expect": "^29.2.1",
+    "expect": "^30.4.1",
     "google-auth-library": "^8.2.0",
-    "googleapis": "^105.0.0",
-    "mocha": "^10.0.0",
-    "uuid": "^8.3.2"
+    "googleapis": "^173.0.0",
+    "mocha": "^11.7.6",
+    "uuid": "^14.0.1"
   }
 }
